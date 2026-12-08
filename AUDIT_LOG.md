@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Mon Dec  7 10:58:15 UTC 2026
+Generated on: Tue Dec  8 12:49:00 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -156,6 +156,14 @@ cargo-deny failed or flagged warnings
 [0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0344
 [0m[0m[1m[31mSeverity: [0m 7.5 (high)
 [0m[0m[1m[31mSolution: [0m Upgrade to >=0.9.1
+
+[0m[0m[1m[31mCrate:    [0m serde_json
+[0m[0m[1m[31mVersion:  [0m 1.0.149
+[0m[0m[1m[31mTitle:    [0m Deserialization of `bool` in a map key can produce non-UTF-8 error message
+[0m[0m[1m[31mDate:     [0m 2026-12-06
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0659
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0659
+[0m[0m[1m[31mSolution: [0m Upgrade to >=1.0.156
 
 [0m[0m[1m[31mCrate:    [0m serde_json
 [0m[0m[1m[31mVersion:  [0m 1.0.149
